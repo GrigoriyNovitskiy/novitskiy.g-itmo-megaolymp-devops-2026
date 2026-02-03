@@ -1,0 +1,1 @@
+# novitskiy.g-itmo-megaolymp-devops-2026
